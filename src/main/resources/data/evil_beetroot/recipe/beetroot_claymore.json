@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "B": {
+      "item": "evil_beetroot:beetroot_diamond"
+    }
+  },
+  "pattern": [
+    "B",
+    "B",
+    "#"
+  ],
+  "result": {
+    "id": "evil_beetroot:beetroot_claymore"
+  },
+  "show_notification": true
+}
